@@ -7223,3 +7223,58 @@
   Link: https://www.hipaajournal.com/hipaa-privacy-rule-changes-editorial/
 
 ---
+### 🗓️ Coleta de Dados Brutos - 02/12/2026
+
+- **[Cloud]** What&#39;s New in Azure Architecture Center - Azure Architecture Center | Microsoft Learn (Azure Microsoft)
+  Link: https://learn.microsoft.com/en-us/azure/architecture/changelog
+
+- **[Cloud]** AWS builds for more ambitious agents (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+- **[Cloud]** AWS is making a higher standard of security possible (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
+- **[Cloud]** AWS builds new paths from idea to app for developers (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/
+
+- **[Cloud]** Sem atualizações disponíveis para Google Cloud Platform.
+- **[Cloud]** Oracle Cloud Infrastructure Release Notes (Oracle Cloud Infrastructure)
+  Link: https://www.oracle.com/corporate/index.html
+
+- **[Containers]** Kubernetes v1.38 Sneak Peek (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/
+- **[Containers]** Scheduling the removal of the kube-proxy IPVS backend (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/11/16/ipvs-removal/
+- **[Containers]** From Working Group to SIG Architecture: spotlight on AI Conformance (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/
+
+- **[Database]** pgDay Paris 2027: A PostgreSQL rendezvous in Paris (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pgday-paris-2027-a-postgresql-rendezvous-in-paris-3455/
+- **[Database]** arcodash 0.2: open-source SQL dashboards with scheduled data checks, with PostgreSQL support (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/arcodash-02-open-source-sql-dashboards-with-scheduled-data-checks-with-postgresql-support-3453/
+- **[Database]** Code of Conduct Committee Seeking New Volunteers (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/code-of-conduct-committee-seeking-new-volunteers-3454/
+
+- **[IaC]** Sem atualizações disponíveis para HashiCorp Terraform.
+- **[Automation]** Open source (Red Hat Ansible)
+  Link: https://static.redhat.com
+- **[Automation]** Red Hat (Red Hat Ansible)
+  Link: https://consent.trustarc.com
+
+- **[Inteligência Artificial]** Newsroom \ Anthropic (Anthropic News (Claude))
+  Link: https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif
+
+- **[Multicloud]** Sem atualizações disponíveis para The New Stack (Multicloud & DevOps).
+- **[Segurança]** Post-quantum cryptography is still safe (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/pq-is-still-safe/
+- **[Segurança]** Introducing Search for Agents (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/search-for-agents/
+- **[Segurança]** Probing DNS at Cloudflare (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/probing-dns-at-cloudflare/
+
+- **[HealthTech]** Ransomware Groups Attack Medical Practices in California, Alabama, and North Carolina (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/ransomware-valley-health-team-new-century-opthalmology-internal-medicine-cullman/
+- **[HealthTech]** Exposed Rhysida Server Provides Detailed Insights into Healthcare Ransomware Attacks (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/exposed-rhysida-server-insights-healthcare-ransomware-attacks/
+- **[HealthTech]** Quantum Health Ransomware Suspects Arrested in Ukraine (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/quantum-health-ransomware-attack-suspects-arrested/
+
+---
