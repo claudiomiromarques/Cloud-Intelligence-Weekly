@@ -7278,3 +7278,58 @@
   Link: https://www.hipaajournal.com/quantum-health-ransomware-attack-suspects-arrested/
 
 ---
+### 🗓️ Coleta de Dados Brutos - 03/12/2026
+
+- **[Cloud]** What&#39;s New in Azure Architecture Center - Azure Architecture Center | Microsoft Learn (Azure Microsoft)
+  Link: https://learn.microsoft.com/en-us/azure/architecture/changelog
+
+- **[Cloud]** AWS helps agents do more with your data (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+- **[Cloud]** AWS builds for more ambitious agents (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+- **[Cloud]** AWS is making a higher standard of security possible (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
+
+- **[Cloud]** Sem atualizações disponíveis para Google Cloud Platform.
+- **[Cloud]** Oracle Cloud Infrastructure Release Notes (Oracle Cloud Infrastructure)
+  Link: https://www.oracle.com/corporate/index.html
+
+- **[Containers]** Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/
+- **[Containers]** Kubernetes v1.38 Sneak Peek (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/
+- **[Containers]** Scheduling the removal of the kube-proxy IPVS backend (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/11/16/ipvs-removal/
+
+- **[Database]** CERN PGDay 2027: Schedule Published (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/cern-pgday-2027-schedule-published-3457/
+- **[Database]** Seqora: a desktop client for PostgreSQL, with a free EXPLAIN visualizer (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/seqora-a-desktop-client-for-postgresql-with-a-free-explain-visualizer-3458/
+- **[Database]** pgDay Paris 2027: A PostgreSQL rendezvous in Paris (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pgday-paris-2027-a-postgresql-rendezvous-in-paris-3455/
+
+- **[IaC]** Sem atualizações disponíveis para HashiCorp Terraform.
+- **[Automation]** Open source (Red Hat Ansible)
+  Link: https://static.redhat.com
+- **[Automation]** Red Hat (Red Hat Ansible)
+  Link: https://consent.trustarc.com
+
+- **[Inteligência Artificial]** Newsroom \ Anthropic (Anthropic News (Claude))
+  Link: https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif
+
+- **[Multicloud]** Sem atualizações disponíveis para The New Stack (Multicloud & DevOps).
+- **[Segurança]** Varlock is joining Cloudflare (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/varlock-joins-cloudflare/
+- **[Segurança]** Post-quantum cryptography is still safe (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/pq-is-still-safe/
+- **[Segurança]** Introducing Search for Agents (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/search-for-agents/
+
+- **[HealthTech]** Healthcare at Risk as Threat Actors Weaponize Agentic Offensive Frameworks (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/healthcare-threat-agentic-offensive-frameworks/
+- **[HealthTech]** Proliance Surgeons Discloses Cybersecurity Incident Affecting 1.69M Patients (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/proliance-surgeons-data-breach/
+- **[HealthTech]** Critical Default Credential Vulnerability Affects Mirth Connect, BridgeLink and Open Integration Engine (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/critical-vulnerability-mirth-connect-bridgelink-open-integration-engine/
+
+---
