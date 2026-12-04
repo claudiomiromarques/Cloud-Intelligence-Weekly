@@ -7333,3 +7333,58 @@
   Link: https://www.hipaajournal.com/critical-vulnerability-mirth-connect-bridgelink-open-integration-engine/
 
 ---
+### 🗓️ Coleta de Dados Brutos - 04/12/2026
+
+- **[Cloud]** What&#39;s New in Azure Architecture Center - Azure Architecture Center | Microsoft Learn (Azure Microsoft)
+  Link: https://learn.microsoft.com/en-us/azure/architecture/changelog
+
+- **[Cloud]** AWS helps agents do more with your data (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+- **[Cloud]** AWS builds for more ambitious agents (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+- **[Cloud]** AWS is making a higher standard of security possible (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
+
+- **[Cloud]** Sem atualizações disponíveis para Google Cloud Platform.
+- **[Cloud]** Oracle Cloud Infrastructure Release Notes (Oracle Cloud Infrastructure)
+  Link: https://www.oracle.com/corporate/index.html
+
+- **[Containers]** Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/
+- **[Containers]** Kubernetes v1.38 Sneak Peek (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/
+- **[Containers]** Scheduling the removal of the kube-proxy IPVS backend (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/11/16/ipvs-removal/
+
+- **[Database]** pg_kpart version 2.0 released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pg_kpart-version-20-released-3461/
+- **[Database]** pg-cve-mcp 2.0.1 Released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pg-cve-mcp-201-released-3459/
+- **[Database]** CFP is open for POSETTE: An Event for Postgres 2027 (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/cfp-is-open-for-posette-an-event-for-postgres-2027-3460/
+
+- **[IaC]** Sem atualizações disponíveis para HashiCorp Terraform.
+- **[Automation]** Open source (Red Hat Ansible)
+  Link: https://static.redhat.com
+- **[Automation]** Red Hat (Red Hat Ansible)
+  Link: https://consent.trustarc.com
+
+- **[Inteligência Artificial]** Newsroom \ Anthropic (Anthropic News (Claude))
+  Link: https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif
+
+- **[Multicloud]** Sem atualizações disponíveis para The New Stack (Multicloud & DevOps).
+- **[Segurança]** Project Quantum Leap: Cloudflare will be fully post-quantum in 2027 (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/project-quantum-leap/
+- **[Segurança]** Varlock is joining Cloudflare (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/varlock-joins-cloudflare/
+- **[Segurança]** Post-quantum cryptography is still safe (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/pq-is-still-safe/
+
+- **[HealthTech]** LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/
+- **[HealthTech]** Healthcare at Risk as Threat Actors Weaponize Agentic Offensive Frameworks (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/healthcare-threat-agentic-offensive-frameworks/
+- **[HealthTech]** Proliance Surgeons Discloses Cybersecurity Incident Affecting 1.69M Patients (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/proliance-surgeons-data-breach/
+
+---
