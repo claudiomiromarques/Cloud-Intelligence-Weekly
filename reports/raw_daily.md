@@ -7498,3 +7498,58 @@
   Link: https://www.hipaajournal.com/electrostim-medical-services-hipaa-penalty/
 
 ---
+### 🗓️ Coleta de Dados Brutos - 07/12/2026
+
+- **[Cloud]** What&#39;s New in Azure Architecture Center - Azure Architecture Center | Microsoft Learn (Azure Microsoft)
+  Link: https://learn.microsoft.com/en-us/azure/architecture/changelog
+
+- **[Cloud]** AWS helps agents do more with your data (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+- **[Cloud]** AWS builds for more ambitious agents (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+- **[Cloud]** AWS is making a higher standard of security possible (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
+
+- **[Cloud]** Sem atualizações disponíveis para Google Cloud Platform.
+- **[Cloud]** Oracle Cloud Infrastructure Release Notes (Oracle Cloud Infrastructure)
+  Link: https://www.oracle.com/corporate/index.html
+
+- **[Containers]** Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/
+- **[Containers]** Kubernetes v1.38 Sneak Peek (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/
+- **[Containers]** Scheduling the removal of the kube-proxy IPVS backend (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/11/16/ipvs-removal/
+
+- **[Database]** Pgpool-II 4.8 beta1 released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pgpool-ii-48-beta1-released-3462/
+- **[Database]** HypoPG 1.4.6 is out! (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/hypopg-146-is-out-3472/
+- **[Database]** pg_dbms_job v2.1 released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pg_dbms_job-v21-released-3466/
+
+- **[IaC]** Sem atualizações disponíveis para HashiCorp Terraform.
+- **[Automation]** Open source (Red Hat Ansible)
+  Link: https://static.redhat.com
+- **[Automation]** Red Hat (Red Hat Ansible)
+  Link: https://consent.trustarc.com
+
+- **[Inteligência Artificial]** Newsroom \ Anthropic (Anthropic News (Claude))
+  Link: https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif
+
+- **[Multicloud]** Sem atualizações disponíveis para The New Stack (Multicloud & DevOps).
+- **[Segurança]** Project Quantum Leap: Cloudflare will be fully post-quantum in 2027 (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/project-quantum-leap/
+- **[Segurança]** Varlock is joining Cloudflare (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/varlock-joins-cloudflare/
+- **[Segurança]** Post-quantum cryptography is still safe (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/pq-is-still-safe/
+
+- **[HealthTech]** Five Healthcare Providers Announce Data Privacy Incidents (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/five-healthcare-providers-data-breaches/
+- **[HealthTech]** HIPAA Business Associate Agreement: Free Template December 2026 (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/free-hipaa-business-associate-agreement-template/
+- **[HealthTech]** Free Webinar This Week: What the New HIPAA Privacy Rule Means for Your Small Practice (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/what-the-new-hipaa-privacy-rule-means-for-your-small-practice/
+
+---
