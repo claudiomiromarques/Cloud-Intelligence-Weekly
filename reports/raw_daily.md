@@ -7663,3 +7663,58 @@
   Link: https://www.hipaajournal.com/what-the-new-hipaa-privacy-rule-means-for-your-small-practice/
 
 ---
+### 🗓️ Coleta de Dados Brutos - 10/12/2026
+
+- **[Cloud]** What&#39;s New in Azure Architecture Center - Azure Architecture Center | Microsoft Learn (Azure Microsoft)
+  Link: https://learn.microsoft.com/en-us/azure/architecture/changelog
+
+- **[Cloud]** AWS helps agents do more with your data (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+- **[Cloud]** AWS builds for more ambitious agents (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+- **[Cloud]** AWS is making a higher standard of security possible (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
+
+- **[Cloud]** Sem atualizações disponíveis para Google Cloud Platform.
+- **[Cloud]** Oracle Cloud Infrastructure Release Notes (Oracle Cloud Infrastructure)
+  Link: https://www.oracle.com/corporate/index.html
+
+- **[Containers]** Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/
+- **[Containers]** Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/
+- **[Containers]** Kubernetes v1.38 Sneak Peek (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/
+
+- **[Database]** PGConf.de 2027 – CFP is Open (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pgconfde-2027-cfp-is-open-3473/
+- **[Database]** Prague PostgreSQL Developer Day 2027 / May 18-19 (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/prague-postgresql-developer-day-2027-may-18-19-3475/
+- **[Database]** pg_repack_safe 1.0.0: a safe guard for REPACK (CONCURRENTLY) (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pg_repack_safe-100-a-safe-guard-for-repack-concurrently-3467/
+
+- **[IaC]** Sem atualizações disponíveis para HashiCorp Terraform.
+- **[Automation]** Open source (Red Hat Ansible)
+  Link: https://static.redhat.com
+- **[Automation]** Red Hat (Red Hat Ansible)
+  Link: https://consent.trustarc.com
+
+- **[Inteligência Artificial]** Newsroom \ Anthropic (Anthropic News (Claude))
+  Link: https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif
+
+- **[Multicloud]** Sem atualizações disponíveis para The New Stack (Multicloud & DevOps).
+- **[Segurança]** What we learned from scaling Git to 40 million repos in 3 months (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
+- **[Segurança]** Introducing Cloud Workload Security: A policy check before cloud changes (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/introducing-cloud-workload-security/
+- **[Segurança]** Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+
+- **[HealthTech]** Four HIPAA-Regulated Entities Report Data Breaches Affecting More Than 37,000 Individuals (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/mankato-clinic-alliance-coal-brightmoor-hospice-ford-audio-systems-data-breaches/
+- **[HealthTech]** Medstreaming Settles Class Action Data Breach Lawsuit (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/medstreaming-data-breach-settlement/
+- **[HealthTech]** UIC College of Medicine, Hoag Hospital Among Latest Healthcare Data Breach Victims (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/uic-college-medicine-hoag-hospital-data-breaches/
+
+---
