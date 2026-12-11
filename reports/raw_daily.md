@@ -7718,3 +7718,58 @@
   Link: https://www.hipaajournal.com/uic-college-medicine-hoag-hospital-data-breaches/
 
 ---
+### 🗓️ Coleta de Dados Brutos - 11/12/2026
+
+- **[Cloud]** What&#39;s New in Azure Architecture Center - Azure Architecture Center | Microsoft Learn (Azure Microsoft)
+  Link: https://learn.microsoft.com/en-us/azure/architecture/changelog
+
+- **[Cloud]** AWS helps agents do more with your data (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+- **[Cloud]** AWS builds for more ambitious agents (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+- **[Cloud]** AWS is making a higher standard of security possible (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
+
+- **[Cloud]** Sem atualizações disponíveis para Google Cloud Platform.
+- **[Cloud]** Oracle Cloud Infrastructure Release Notes (Oracle Cloud Infrastructure)
+  Link: https://www.oracle.com/corporate/index.html
+
+- **[Containers]** Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/
+- **[Containers]** Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/
+- **[Containers]** Kubernetes v1.38 Sneak Peek (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/
+
+- **[Database]** Changes to the PostgreSQL Minor Release Schedule (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/changes-to-the-postgresql-minor-release-schedule-3482/
+- **[Database]** PGConf.de 2027 – CFP is Open (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pgconfde-2027-cfp-is-open-3473/
+- **[Database]** Prague PostgreSQL Developer Day 2027 / May 18-19 (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/prague-postgresql-developer-day-2027-may-18-19-3475/
+
+- **[IaC]** Sem atualizações disponíveis para HashiCorp Terraform.
+- **[Automation]** Open source (Red Hat Ansible)
+  Link: https://static.redhat.com
+- **[Automation]** Red Hat (Red Hat Ansible)
+  Link: https://consent.trustarc.com
+
+- **[Inteligência Artificial]** Newsroom \ Anthropic (Anthropic News (Claude))
+  Link: https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif
+
+- **[Multicloud]** Sem atualizações disponíveis para The New Stack (Multicloud & DevOps).
+- **[Segurança]** Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/pq-your-domain/
+- **[Segurança]** Open-sourcing Infire: Lessons from building an inference engine in Rust (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/open-sourcing-infire/
+- **[Segurança]** What we learned from scaling Git to 40 million repos in 3 months (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
+
+- **[HealthTech]** Accumedic Data Breach Affects Multiple New York Mental Health Providers (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/accumedic-computer-systems-data-breach/
+- **[HealthTech]** Threat Actors Actively Targeting OpenEMR Electronic Health Record Platform (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/vulncheck-openemr-honeypots-targeted/
+- **[HealthTech]** UI Community HomeCare Pays $4 Million to Settle Data Breach Lawsuit (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/ui-community-homecare-data-breach-settlement/
+
+---
