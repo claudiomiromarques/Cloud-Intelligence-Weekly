@@ -7883,3 +7883,58 @@
   Link: https://www.hipaajournal.com/ui-community-homecare-data-breach-settlement/
 
 ---
+### 🗓️ Coleta de Dados Brutos - 14/12/2026
+
+- **[Cloud]** What&#39;s New in Azure Architecture Center - Azure Architecture Center | Microsoft Learn (Azure Microsoft)
+  Link: https://learn.microsoft.com/en-us/azure/architecture/changelog
+
+- **[Cloud]** AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/
+- **[Cloud]** AWS helps agents do more with your data (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+- **[Cloud]** AWS builds for more ambitious agents (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+
+- **[Cloud]** Sem atualizações disponíveis para Google Cloud Platform.
+- **[Cloud]** Oracle Cloud Infrastructure Release Notes (Oracle Cloud Infrastructure)
+  Link: https://www.oracle.com/corporate/index.html
+
+- **[Containers]** Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/
+- **[Containers]** Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/
+- **[Containers]** Kubernetes v1.38 Sneak Peek (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/
+
+- **[Database]** pgbreaker 0.1.0 released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pgbreaker-010-released-3488/
+- **[Database]** check_pgbackrest 2.5 has been released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/check_pgbackrest-25-has-been-released-3489/
+- **[Database]** pg_rowbranch 0.1.2: git-style branches for table rows in PostgreSQL 18 (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pg_rowbranch-012-git-style-branches-for-table-rows-in-postgresql-18-3487/
+
+- **[IaC]** Sem atualizações disponíveis para HashiCorp Terraform.
+- **[Automation]** Open source (Red Hat Ansible)
+  Link: https://static.redhat.com
+- **[Automation]** Red Hat (Red Hat Ansible)
+  Link: https://consent.trustarc.com
+
+- **[Inteligência Artificial]** Newsroom \ Anthropic (Anthropic News (Claude))
+  Link: https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif
+
+- **[Multicloud]** Sem atualizações disponíveis para The New Stack (Multicloud & DevOps).
+- **[Segurança]** Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/terms-and-privacy-policy-update/
+- **[Segurança]** Programmable Flow Protection is now generally available (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/programmable-flow-protection-ga/
+- **[Segurança]** Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/pq-your-domain/
+
+- **[HealthTech]** Bigfork Valley Hospital Settles Class Action Data Breach Lawsuit (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/bifork-valley-hospital-data-breach-settlement/
+- **[HealthTech]** RevSpring Data Breach Affects 2.2 Million Patients (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/revspring-data-breach/
+- **[HealthTech]** Accumedic Data Breach Affects Multiple New York Mental Health Providers (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/accumedic-computer-systems-data-breach/
+
+---
