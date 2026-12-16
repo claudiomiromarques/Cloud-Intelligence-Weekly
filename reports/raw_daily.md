@@ -7993,3 +7993,58 @@
   Link: https://www.hipaajournal.com/healthcare-data-breach-statistics/
 
 ---
+### 🗓️ Coleta de Dados Brutos - 16/12/2026
+
+- **[Cloud]** What&#39;s New in Azure Architecture Center - Azure Architecture Center | Microsoft Learn (Azure Microsoft)
+  Link: https://learn.microsoft.com/en-us/azure/architecture/changelog
+
+- **[Cloud]** AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/
+- **[Cloud]** AWS helps agents do more with your data (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+- **[Cloud]** AWS builds for more ambitious agents (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+
+- **[Cloud]** Sem atualizações disponíveis para Google Cloud Platform.
+- **[Cloud]** Oracle Cloud Infrastructure Release Notes (Oracle Cloud Infrastructure)
+  Link: https://www.oracle.com/corporate/index.html
+
+- **[Containers]** Joint Statement on sorona.xyz and Vulnerability Disclosures (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/15/sorona-statement/
+- **[Containers]** Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/
+- **[Containers]** Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/
+
+- **[Database]** Cygnet 1.3.0 released: a PostgreSQL-first ORM for Python (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/cygnet-130-released-a-postgresql-first-orm-for-python-3485/
+- **[Database]** Patroni 4.1.6 and 4.0.12 released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/patroni-416-and-4012-released-3492/
+- **[Database]** pg_log_streamer 1.0.0 released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pg_log_streamer-100-released-3490/
+
+- **[IaC]** Sem atualizações disponíveis para HashiCorp Terraform.
+- **[Automation]** Open source (Red Hat Ansible)
+  Link: https://static.redhat.com
+- **[Automation]** Red Hat (Red Hat Ansible)
+  Link: https://consent.trustarc.com
+
+- **[Inteligência Artificial]** Newsroom \ Anthropic (Anthropic News (Claude))
+  Link: https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif
+
+- **[Multicloud]** Sem atualizações disponíveis para The New Stack (Multicloud & DevOps).
+- **[Segurança]** A year in milliseconds: 2026 Radar Year in Review (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/radar-2026-year-in-review/
+- **[Segurança]** You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/oidc-workers-bindings/
+- **[Segurança]** So much crawling goes to waste. We looked at how to make it smarter. (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/crawler-waste-freshness/
+
+- **[HealthTech]** CareCloud Agrees to Pay $4 Million to Settle Class Action Data Breach Litigation (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/carecloud-data-breach-settlement/
+- **[HealthTech]** Federation of State Medical Boards Proposes AI Oversight Framework (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/federation-state-medical-boards-ai-oversight-framework/
+- **[HealthTech]** Metrocare Services, Allay Primary Care, and Northeastern Health System Announce Data Breaches (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/metrocare-services-allay-primary-care-northeastern-health-system-data-breaches/
+
+---
