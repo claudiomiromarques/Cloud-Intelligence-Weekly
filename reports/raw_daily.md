@@ -7938,3 +7938,58 @@
   Link: https://www.hipaajournal.com/accumedic-computer-systems-data-breach/
 
 ---
+### 🗓️ Coleta de Dados Brutos - 16/12/2026
+
+- **[Cloud]** What&#39;s New in Azure Architecture Center - Azure Architecture Center | Microsoft Learn (Azure Microsoft)
+  Link: https://learn.microsoft.com/en-us/azure/architecture/changelog
+
+- **[Cloud]** AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/
+- **[Cloud]** AWS helps agents do more with your data (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+- **[Cloud]** AWS builds for more ambitious agents (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+
+- **[Cloud]** Sem atualizações disponíveis para Google Cloud Platform.
+- **[Cloud]** Oracle Cloud Infrastructure Release Notes (Oracle Cloud Infrastructure)
+  Link: https://www.oracle.com/corporate/index.html
+
+- **[Containers]** Joint Statement on sorona.xyz and Vulnerability Disclosures (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/15/sorona-statement/
+- **[Containers]** Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/
+- **[Containers]** Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/
+
+- **[Database]** Cygnet 1.3.0 released: a PostgreSQL-first ORM for Python (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/cygnet-130-released-a-postgresql-first-orm-for-python-3485/
+- **[Database]** Patroni 4.1.6 and 4.0.12 released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/patroni-416-and-4012-released-3492/
+- **[Database]** pg_log_streamer 1.0.0 released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pg_log_streamer-100-released-3490/
+
+- **[IaC]** Sem atualizações disponíveis para HashiCorp Terraform.
+- **[Automation]** Open source (Red Hat Ansible)
+  Link: https://static.redhat.com
+- **[Automation]** Red Hat (Red Hat Ansible)
+  Link: https://consent.trustarc.com
+
+- **[Inteligência Artificial]** Newsroom \ Anthropic (Anthropic News (Claude))
+  Link: https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif
+
+- **[Multicloud]** Sem atualizações disponíveis para The New Stack (Multicloud & DevOps).
+- **[Segurança]** Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/terms-and-privacy-policy-update/
+- **[Segurança]** Programmable Flow Protection is now generally available (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/programmable-flow-protection-ga/
+- **[Segurança]** Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/pq-your-domain/
+
+- **[HealthTech]** International Law Enforcement Operation Disrupts Akira Ransomware Group (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/akira-ransomware-group-disruption/
+- **[HealthTech]** Praxis EMR Listed by Three Threat Groups; Three More Ransomware Attacks Confirmed (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/southwest-orthopedic-praxis-emr-green-clinic-greater-mental-health-ny-data-breaches/
+- **[HealthTech]** Healthcare Data Breach Statistics – Updated for 2026 (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/healthcare-data-breach-statistics/
+
+---
