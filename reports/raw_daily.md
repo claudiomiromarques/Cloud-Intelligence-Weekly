@@ -8158,3 +8158,58 @@
   Link: https://www.hipaajournal.com/carecloud-data-breach-settlement/
 
 ---
+### 🗓️ Coleta de Dados Brutos - 19/12/2026
+
+- **[Cloud]** What&#39;s New in Azure Architecture Center - Azure Architecture Center | Microsoft Learn (Azure Microsoft)
+  Link: https://learn.microsoft.com/en-us/azure/architecture/changelog
+
+- **[Cloud]** AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/
+- **[Cloud]** AWS helps agents do more with your data (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+- **[Cloud]** AWS builds for more ambitious agents (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+
+- **[Cloud]** Sem atualizações disponíveis para Google Cloud Platform.
+- **[Cloud]** Oracle Cloud Infrastructure Release Notes (Oracle Cloud Infrastructure)
+  Link: https://www.oracle.com/corporate/index.html
+
+- **[Containers]** Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/
+- **[Containers]** Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/
+- **[Containers]** Kubernetes v1.38: The Lotus of the Heart (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/
+
+- **[Database]** pg_yaap v0.0.5 — independent vectorized OLAP engine as a PostgreSQL 18 extension (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pg_yaap-v005-independent-vectorized-olap-engine-as-a-postgresql-18-extension-3495/
+- **[Database]** Patroni 5.0.0 released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/patroni-500-released-3494/
+- **[Database]** Cygnet 1.3.0 released: a PostgreSQL-first ORM for Python (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/cygnet-130-released-a-postgresql-first-orm-for-python-3485/
+
+- **[IaC]** Sem atualizações disponíveis para HashiCorp Terraform.
+- **[Automation]** Open source (Red Hat Ansible)
+  Link: https://static.redhat.com
+- **[Automation]** Red Hat (Red Hat Ansible)
+  Link: https://consent.trustarc.com
+
+- **[Inteligência Artificial]** Newsroom \ Anthropic (Anthropic News (Claude))
+  Link: https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif
+
+- **[Multicloud]** Sem atualizações disponíveis para The New Stack (Multicloud & DevOps).
+- **[Segurança]** Observing BGP during an RPKI outage (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/bgp-during-rpki-outage/
+- **[Segurança]** A year in milliseconds: 2026 Radar Year in Review (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/radar-2026-year-in-review/
+- **[Segurança]** You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/oidc-workers-bindings/
+
+- **[HealthTech]** OCR Settles HIPAA Case with Central Kentucky Radiology for $185,000 (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/central-kentucky-radiology-hipaa-settlement/
+- **[HealthTech]** October 2026 Healthcare Data Breach Report (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/october-2026-healthcare-data-breach-report/
+- **[HealthTech]** HIPAA Violation Cases: Types & Consequences (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/hipaa-violation-cases/
+
+---
