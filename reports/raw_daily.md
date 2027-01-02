@@ -8928,3 +8928,58 @@
   Link: https://www.hipaajournal.com/senior-care-facilities-experience-disruption-due-to-outages-at-three-ehr-vendors/
 
 ---
+### 🗓️ Coleta de Dados Brutos - 02/01/2027
+
+- **[Cloud]** What&#39;s New in Azure Architecture Center - Azure Architecture Center | Microsoft Learn (Azure Microsoft)
+  Link: https://learn.microsoft.com/en-us/azure/architecture/changelog
+
+- **[Cloud]** AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/
+- **[Cloud]** AWS helps agents do more with your data (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+- **[Cloud]** AWS builds for more ambitious agents (Amazon Web Services)
+  Link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+
+- **[Cloud]** Sem atualizações disponíveis para Google Cloud Platform.
+- **[Cloud]** Oracle Cloud Infrastructure Release Notes (Oracle Cloud Infrastructure)
+  Link: https://www.oracle.com/corporate/index.html
+
+- **[Containers]** Kubernetes v1.38: Reporting Node Drain Progress (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/
+- **[Containers]** Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/
+- **[Containers]** Kubernetes v1.38: Per-Pod PID Limits in Alpha (Kubernetes Community)
+  Link: https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/
+
+- **[Database]** pg_statement_rollback v1.7 has been released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/
+- **[Database]** Branchkit: open source database branching for your local PostgreSQL (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/branchkit-open-source-database-branching-for-your-local-postgresql-3508/
+- **[Database]** credcheck v6.1 has been released (PostgreSQL Global)
+  Link: https://www.postgresql.org/about/news/credcheck-v61-has-been-released-3511/
+
+- **[IaC]** Sem atualizações disponíveis para HashiCorp Terraform.
+- **[Automation]** Open source (Red Hat Ansible)
+  Link: https://static.redhat.com
+- **[Automation]** Red Hat (Red Hat Ansible)
+  Link: https://consent.trustarc.com
+
+- **[Inteligência Artificial]** Newsroom \ Anthropic (Anthropic News (Claude))
+  Link: https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif
+
+- **[Multicloud]** Sem atualizações disponíveis para The New Stack (Multicloud & DevOps).
+- **[Segurança]** Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/tepd-disaggregation/
+- **[Segurança]** Introducing Autonomous WAF: The attack is in the pattern (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/autonomous-waf/
+- **[Segurança]** How we built UDP flood protection for Cloudflare Realtime (Cloudflare Engineering (Segurança & Edge))
+  Link: https://blog.cloudflare.com/dos-protection-stun-turn/
+
+- **[HealthTech]** New HIPAA Regulations in 2027 (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/new-hipaa-regulations/
+- **[HealthTech]** HIPAA Updates and HIPAA Changes in 2027 (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/hipaa-updates-hipaa-changes/
+- **[HealthTech]** MCBS Agrees to Pay $2.3 Million to Settle Data Breach Lawsuit (Maturidade e Governança de TI em Saúde (LGPD))
+  Link: https://www.hipaajournal.com/mcbs-data-breach-settlement/
+
+---
